@@ -3,18 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Borrar tu cuenta · Opositor</title>
-<meta name="theme-color" content="#0b111a">
+<title>Borrar tu cuenta · Oposican</title>
+<meta name="description" content="Cómo pedir el borrado de tu cuenta de Oposican y qué datos se eliminan.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b111a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f8fc" media="(prefers-color-scheme: light)">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icono-192.png">
 <link rel="stylesheet" href="estilo.css">
+<script>try{var t=localStorage.getItem('oposican_tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="tema.js" defer></script>
 </head>
 <body>
-<div class="wrap">
+<a class="saltar" href="#main">Saltar al contenido</a>
 <header class="top">
-  <a class="marca" href="./"><span class="logo" aria-hidden="true">📘</span>Opositor</a>
-  <nav><a href="./">Inicio</a><a href="privacidad.html">Privacidad</a></nav>
+  <div class="wrap">
+    <a class="marca" href="./"><img src="img/favicon.png" alt="" width="38" height="38">OPOSICAN</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="./">Inicio</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+    <button class="tema" type="button" aria-label="Cambiar tema claro u oscuro" title="Tema claro / oscuro">◐</button>
+  </div>
 </header>
-<main>
-<h1>Borrar tu cuenta de Opositor</h1>
+
+<main id="main" class="doc">
+<div class="wrap leer">
+<p class="kick">Tu cuenta</p>
+<h1>Borrar tu cuenta de Oposican</h1>
 <div class="card">
   <h3>Cómo pedirlo</h3>
   <ol>
@@ -29,15 +45,24 @@
   <li>Tu perfil: nombre, nickname, teléfono y foto.</li>
   <li>Tus datos de acceso: fecha de la prueba y hasta cuándo tienes acceso.</li>
   <li>Tu pertenencia a academias.</li>
+  <li>Los resúmenes de tus tests guardados en el servidor (solo existen si estabas en una academia).</li>
+  <li>Tu correo de las listas de alumnos de las academias que te apuntaron.</li>
 </ul>
 <h2>Qué no hace falta borrar</h2>
-<p>Tu progreso de estudio se guarda solo en tu dispositivo: se borra al desinstalar la app o al borrar sus datos. Los registros técnicos del servidor se borran solos en pocos días.</p>
+<p>Si no estabas en ninguna academia, tu progreso de estudio solo está en tu dispositivo: se borra al desinstalar la app o al borrar sus datos. Los registros técnicos del servidor se borran solos en pocos días. Si una ley nos obliga a conservar algo (por ejemplo, datos de compras a efectos fiscales), lo guardamos solo el tiempo que marque.</p>
+<p>Las suscripciones de Google Play se cancelan desde Google Play: borrar la cuenta no detiene la renovación.</p>
 <p class="muted">Más detalles en la <a href="privacidad.html">política de privacidad</a>.</p>
-</main>
-<footer>
-  <a href="./">Inicio</a><a href="privacidad.html">Política de privacidad</a><a href="mailto:opositor.app@gmail.com">Contacto</a>
-  <p>© 2026 Opositor</p>
-</footer>
 </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="marca" href="./"><img src="img/favicon.png" alt="" width="30" height="30">OPOSICAN</a>
+    <nav aria-label="Pie">
+      <a href="./">Inicio</a><a href="privacidad.html">Política de privacidad</a><a href="mailto:opositor.app@gmail.com">Contacto</a>
+    </nav>
+    <p style="margin:0">© 2026 Oposican</p>
+  </div>
+</footer>
 </body>
 </html>

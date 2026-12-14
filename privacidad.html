@@ -3,84 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Política de privacidad · Opositor</title>
-<meta name="description" content="Qué datos trata la app Opositor, para qué, con quién y cómo ejercer tus derechos.">
-<meta name="theme-color" content="#0b111a">
+<title>Política de privacidad · Oposican</title>
+<meta name="description" content="Qué datos trata la app Oposican, para qué, quién los ve y cómo ejercer tus derechos.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b111a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f8fc" media="(prefers-color-scheme: light)">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icono-192.png">
 <link rel="stylesheet" href="estilo.css">
+<script>try{var t=localStorage.getItem('oposican_tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="tema.js" defer></script>
 </head>
 <body>
-<div class="wrap">
+<a class="saltar" href="#main">Saltar al contenido</a>
 <header class="top">
-  <a class="marca" href="./"><span class="logo" aria-hidden="true">📘</span>Opositor</a>
-  <nav><a href="./">Inicio</a><a href="mailto:opositor.app@gmail.com">Contacto</a></nav>
+  <div class="wrap">
+    <a class="marca" href="./"><img src="img/favicon.png" alt="" width="38" height="38">OPOSICAN</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="./">Inicio</a>
+      <a href="mailto:opositor.app@gmail.com">Contacto</a>
+    </nav>
+    <button class="tema" type="button" aria-label="Cambiar tema claro u oscuro" title="Tema claro / oscuro">◐</button>
+  </div>
 </header>
 
-<main>
+<main id="main" class="doc">
+<div class="wrap leer">
+<p class="kick">Privacidad</p>
 <h1>Política de privacidad</h1>
-<p class="muted">Última actualización: 13 de diciembre de 2026</p>
-<p>Esta política explica qué datos personales trata la app <strong>Opositor</strong> (Android y web), para qué los usa, con quién los comparte y cómo puedes ejercer tus derechos. La resumimos así: <strong>solo pedimos lo necesario para que tengas tu cuenta, no mostramos anuncios, no usamos herramientas de analítica ni de seguimiento y no vendemos tus datos.</strong></p>
+<p class="muted">Última actualización: 14 de diciembre de 2026</p>
+
+<div class="resumen">
+  <p>Esta política explica qué datos personales trata la app <strong>Oposican</strong> (Android y web), para qué, quién los ve y cómo ejercer tus derechos. En corto: <strong>pedimos solo lo necesario para tu cuenta, no mostramos anuncios, no usamos analítica ni seguimiento y no vendemos tus datos.</strong> Si estudias con una academia, tu academia ve un resumen de tus tests (lo explicamos en el punto 3).</p>
+</div>
 
 <h2>1. Responsable</h2>
 <div class="card">
-  <p><strong>Responsable del tratamiento:</strong> el titular de la app Opositor.<br>
+  <p><strong>Responsable del tratamiento:</strong> el titular de la app Oposican.<br>
   <strong>Contacto para privacidad:</strong> <a href="mailto:opositor.app@gmail.com">opositor.app@gmail.com</a></p>
 </div>
 
 <h2>2. Qué datos tratamos</h2>
 <div class="tabla"><table>
 <tr><th>Dato</th><th>De dónde sale</th><th>Para qué</th></tr>
-<tr><td>Correo electrónico</td><td>Lo escribes al crear la cuenta, o nos lo da Google si entras con Google</td><td>Identificarte, entrar en tu cuenta, enviarte los correos de confirmación y de recuperación de contraseña</td></tr>
-<tr><td>Contraseña</td><td>La eliges tú (solo si entras con correo)</td><td>Entrar. Se guarda cifrada (hash); nadie puede leerla, tampoco nosotros</td></tr>
-<tr><td>Nickname y teléfono</td><td>Los escribes tú en tu panel de usuario (el teléfono es opcional)</td><td>Mostrar tu nombre dentro de la app y, si lo das, poder contactarte por tu cuenta</td></tr>
-<tr><td>Nombre y foto de perfil</td><td>Google, si entras con Google y tu cuenta los tiene</td><td>Mostrar tu perfil dentro de la app</td></tr>
-<tr><td>Datos de acceso</td><td>Se generan al crear la cuenta</td><td>Saber cuándo empezó tu prueba de 15 días y hasta cuándo tienes acceso</td></tr>
-<tr><td>Academias</td><td>Cuando te unes con el código de una academia</td><td>Darte acceso a su grupo y a sus temarios. Los administradores de esa academia ven tu nombre, tu correo, tu rol y la fecha en que te uniste</td></tr>
-<tr><td>Registros técnicos</td><td>Se generan al usar el servidor (dirección IP, fecha y hora, tipo de dispositivo)</td><td>Seguridad, evitar abusos y resolver fallos</td></tr>
+<tr><td data-t="Dato">Correo electrónico</td><td data-t="De dónde sale">Lo escribes al crear la cuenta, nos lo da Google si entras con Google o lo aporta tu academia al apuntarte (punto 4)</td><td data-t="Para qué">Identificarte, entrar en tu cuenta y enviarte los correos de confirmación y de recuperación de contraseña</td></tr>
+<tr><td data-t="Dato">Contraseña</td><td data-t="De dónde sale">La eliges tú (solo si entras con correo)</td><td data-t="Para qué">Entrar. Se guarda cifrada (hash); nadie puede leerla, tampoco nosotros</td></tr>
+<tr><td data-t="Dato">Nickname y teléfono</td><td data-t="De dónde sale">Los escribes tú en tu panel de usuario (el teléfono es opcional)</td><td data-t="Para qué">Mostrar tu nombre dentro de la app y, si lo das, poder contactarte por tu cuenta</td></tr>
+<tr><td data-t="Dato">Nombre y foto de perfil</td><td data-t="De dónde sale">Google, si entras con Google y tu cuenta los tiene</td><td data-t="Para qué">Mostrar tu perfil dentro de la app</td></tr>
+<tr><td data-t="Dato">Datos de acceso</td><td data-t="De dónde sale">Se generan al crear la cuenta</td><td data-t="Para qué">Saber cuándo empezó tu prueba de 15 días y hasta cuándo tienes acceso</td></tr>
+<tr><td data-t="Dato">Compras de Google Play</td><td data-t="De dónde sale">Google Play, cuando compras o renuevas una suscripción</td><td data-t="Para qué">Darte el acceso que has pagado. Guardamos el identificador de la compra, el número de pedido, el producto, el estado, la fecha de caducidad y si se renueva sola. No vemos tu tarjeta ni tus datos de pago</td></tr>
+<tr><td data-t="Dato">Academia</td><td data-t="De dónde sale">Cuando te unes con el código de una academia o tu academia te apunta</td><td data-t="Para qué">Darte acceso a su grupo, a sus temarios y a su marca. Ver los puntos 3 y 4</td></tr>
+<tr><td data-t="Dato">Resumen de tus tests (solo alumnos de una academia)</td><td data-t="De dónde sale">Lo envía la app al corregir cada test</td><td data-t="Para qué">Que tu academia pueda seguir tu progreso. Ver el punto 3</td></tr>
+<tr><td data-t="Dato">Registros técnicos</td><td data-t="De dónde sale">Se generan al usar el servidor (dirección IP, fecha y hora, tipo de dispositivo)</td><td data-t="Para qué">Seguridad, evitar abusos y resolver fallos</td></tr>
 </table></div>
-<p><strong>Tu progreso de estudio</strong> (tests hechos, fallos, temas vistos, oposición elegida y preferencias) se guarda <strong>solo en tu dispositivo</strong>. No lo enviamos a ningún servidor. La sesión de tu cuenta también se guarda en el dispositivo para que no tengas que entrar cada vez.</p>
-<p>No pedimos tu ubicación, tus contactos, tus fotos ni el micrófono, y no usamos cookies de publicidad ni de analítica.</p>
+<p><strong>Si no estás en ninguna academia, tu progreso de estudio</strong> (tests hechos, fallos, temas vistos, oposición elegida y preferencias) <strong>se guarda solo en tu dispositivo</strong> y no se envía a ningún servidor. La sesión de tu cuenta también se guarda en el dispositivo para que no tengas que entrar cada vez.</p>
+<p><strong>Micrófono (opcional).</strong> Puedes dictarle tus dudas a Opi, la mascota de la app. El micrófono solo se usa mientras pulsas el botón de dictar, y el reconocimiento de voz lo hace el servicio de voz de tu móvil o de tu navegador; no lo grabamos ni lo guardamos. Opi responde dentro de la app: tus dudas no se envían a nuestros servidores ni a ninguna inteligencia artificial.</p>
+<p>No pedimos tu ubicación, tus contactos ni tus fotos, y no usamos cookies de publicidad ni de analítica.</p>
 
-<h2>3. Base legal</h2>
+<h2 id="academias">3. Si estudias con una academia: qué ve tu academia</h2>
+<p>Las academias pueden usar Oposican con sus alumnos y seguir su progreso desde un panel. <strong>Esto solo ocurre si perteneces a una academia activa.</strong> Si no, la app no envía nada de tu estudio.</p>
+<h3>Qué se envía y cuándo</h3>
+<p>Cada vez que corriges un test, la app envía un resumen con:</p>
 <ul>
-  <li><strong>Ejecución del contrato</strong> (art. 6.1.b del RGPD): crear y mantener tu cuenta, tu prueba y tu acceso, y tu pertenencia a una academia.</li>
-  <li><strong>Interés legítimo</strong> (art. 6.1.f del RGPD): los registros técnicos para mantener el servicio seguro.</li>
+  <li>la oposición y el título del test;</li>
+  <li>los aciertos, el total de preguntas y la nota de 0 a 10;</li>
+  <li>los aciertos y el total por cada tema del test;</li>
+  <li>la fecha y la hora.</li>
+</ul>
+<p>Si no tienes conexión, el resumen espera en tu dispositivo (hasta 50) y se envía cuando vuelvas a tenerla. <strong>No se envían</strong> el estudio de temas sin test, las dinámicas de repaso ni el tiempo que pasas en la app. Para evitar abusos, el servidor acepta como máximo 300 tests cada 24 horas por alumno.</p>
+<h3>Quién lo ve</h3>
+<ul>
+  <li><strong>Los administradores de tu academia</strong> ven, por alumno: los tests hechos, el porcentaje de aciertos, el último día que hiciste un test y hasta 3 temas flojos (temas con al menos 3 preguntas y menos del 70&nbsp;% de aciertos). Solo cuentan los tests que hiciste desde que entraste en la academia, y solo mientras sigas en ella.</li>
+  <li>En la lista de alumnos ven además tu correo, tu nombre de perfil, tu estado (invitado, activo o baja), tu código mientras no lo hayas usado y las fechas de invitación, alta y baja.</li>
+  <li>El titular de Oposican puede acceder a esos mismos datos solo para dar soporte técnico a la academia.</li>
+  <li>Las respuestas pregunta a pregunta no las ve nadie: solo tú, en tu dispositivo.</li>
+</ul>
+<h3>Base legal y papel de cada uno</h3>
+<p>Respecto al seguimiento de alumnos, <strong>tu academia es la responsable</strong> del tratamiento y Oposican actúa como <strong>encargado del tratamiento</strong> (art. 28 del RGPD): guardamos y mostramos esos datos por cuenta de la academia. La base legal es la relación que tienes con tu academia (normalmente, tu contrato de formación con ella, art. 6.1.b del RGPD). Para dudas sobre ese uso, puedes dirigirte a tu academia o escribirnos.</p>
+<h3>Cómo dejar de compartir</h3>
+<p>Cuando tu academia te da de baja, deja de ver tu progreso y la app deja de enviarlo. Dentro de la app no hay un botón para salir de la academia: pídele la baja a tu academia o escríbenos y la tramitamos.</p>
+
+<h2>4. Alta por lista de la academia y marca de la academia</h2>
+<p><strong>Alta por lista.</strong> Tu academia puede apuntarte antes de que tengas cuenta: sube tu correo (pegado, en un archivo CSV o en un Excel) para reservarte plaza. Así, <strong>tu correo nos lo aporta la academia</strong>, que debe tener una base para hacerlo (por ejemplo, tu matrícula). Con él se crea un código personal, de un solo uso, que solo vale para ese correo y que caduca a los 60 días (la academia puede elegir de 1 a 365). <strong>Oposican no te escribe</strong>: el código te lo da tu academia. Tu correo se queda en la lista de la academia hasta que esta te dé de baja o nos pidas que lo borremos.</p>
+<p><strong>Marca de la academia.</strong> Si tu academia lo activa, verás su nombre y su logo en la app. La app los guarda también en tu dispositivo para mostrarlos sin conexión. Son datos de la academia, no tuyos.</p>
+
+<h2>5. Base legal</h2>
+<ul>
+  <li><strong>Ejecución del contrato</strong> (art. 6.1.b del RGPD): crear y mantener tu cuenta, tu prueba, tu acceso y tus compras, y tu pertenencia a una academia.</li>
+  <li><strong>Relación con tu academia</strong>: el seguimiento de alumnos y el alta por lista, como se explica en los puntos 3 y 4.</li>
+  <li><strong>Interés legítimo</strong> (art. 6.1.f del RGPD): los registros técnicos y el límite de tests contra abusos, para mantener el servicio seguro.</li>
 </ul>
 
-<h2>4. Con quién se comparten</h2>
-<p>No vendemos ni cedemos tus datos a nadie. Solo intervienen los proveedores que hacen funcionar la app, como encargados del tratamiento:</p>
+<h2>6. Con quién se comparten</h2>
+<p>No vendemos ni cedemos tus datos. Solo intervienen:</p>
 <ul>
   <li><strong>Supabase</strong> (Supabase, Inc.): base de datos, inicio de sesión y envío de los correos de la cuenta. Tus datos se alojan en sus servidores de la Unión Europea (Fráncfort, Alemania). Si hubiera algún acceso desde fuera de la UE, se ampara en las cláusulas contractuales tipo de la Comisión Europea.</li>
-  <li><strong>Google</strong> (Google LLC / Google Ireland Ltd.): solo si eliges «Continuar con Google». Google nos comparte tu correo, tu nombre y tu foto de perfil (permisos <em>openid</em>, <em>email</em> y <em>profile</em>), y nada más. Su tratamiento se rige por la <a href="https://policies.google.com/privacy?hl=es" rel="noopener">política de privacidad de Google</a>.</li>
-  <li><strong>Tu academia</strong>: solo si te unes a una con su código, y solo los datos indicados en el punto 2.</li>
+  <li><strong>Google</strong> (Google LLC / Google Ireland Ltd.): si eliges «Continuar con Google», nos comparte tu correo, tu nombre y tu foto de perfil (permisos <em>openid</em>, <em>email</em> y <em>profile</em>), y nada más. Si compras en <strong>Google Play</strong>, Google gestiona el pago y nos confirma la compra con los datos del punto 2. Se rige por la <a href="https://policies.google.com/privacy?hl=es" rel="noopener">política de privacidad de Google</a>.</li>
+  <li><strong>Tu academia</strong>: solo si perteneces a una, y solo los datos de los puntos 3 y 4.</li>
 </ul>
 <p>Además, si la ley nos obliga, podríamos tener que facilitar datos a las autoridades competentes.</p>
 
-<h2>5. Cuánto tiempo los guardamos</h2>
-<p>Mientras tengas la cuenta. Si la borras, eliminamos tu cuenta, tu perfil, tus datos de acceso y tu pertenencia a academias en un plazo máximo de 30 días. Los registros técnicos se borran solos en pocos días. Solo conservaríamos algún dato si una ley nos obligara a ello, y durante el tiempo que marque.</p>
+<h2>7. Cuánto tiempo los guardamos</h2>
+<p>Mientras tengas la cuenta. Si la borras, eliminamos tu cuenta, tu perfil, tus datos de acceso, tu pertenencia a academias, los resúmenes de tus tests y tu correo de las listas de las academias en un plazo máximo de 30 días. Los registros técnicos se borran solos en pocos días. Solo conservaríamos algún dato si una ley nos obligara (por ejemplo, datos de compras a efectos fiscales), y durante el tiempo que marque.</p>
 
-<h2 id="borrar-cuenta">6. Cómo borrar tu cuenta</h2>
+<h2 id="borrar-cuenta">8. Cómo borrar tu cuenta</h2>
 <div class="card">
-  <p>Escribe a <a href="mailto:opositor.app@gmail.com?subject=Borrar%20mi%20cuenta">opositor.app@gmail.com</a> <strong>desde el correo de tu cuenta</strong> con el asunto «Borrar mi cuenta». La borramos en un máximo de 30 días y te confirmamos por correo cuando esté hecho. Tu progreso de estudio, que está en tu dispositivo, se borra al desinstalar la app o al borrar sus datos.</p>
+  <p>Escribe a <a href="mailto:opositor.app@gmail.com?subject=Borrar%20mi%20cuenta">opositor.app@gmail.com</a> <strong>desde el correo de tu cuenta</strong> con el asunto «Borrar mi cuenta». La borramos en un máximo de 30 días y te lo confirmamos por correo. Más detalles en <a href="borrar-cuenta.html">Borrar mi cuenta</a>.</p>
 </div>
 
-<h2>7. Tus derechos</h2>
-<p>Puedes pedir en cualquier momento <strong>acceso</strong> a tus datos, su <strong>rectificación</strong>, su <strong>supresión</strong>, la <strong>limitación</strong> del tratamiento, la <strong>portabilidad</strong> y <strong>oponerte</strong> a él. Escríbenos a <a href="mailto:opositor.app@gmail.com">opositor.app@gmail.com</a> desde el correo de tu cuenta, o indicándolo, y te respondemos en un plazo máximo de un mes.</p>
+<h2>9. Tus derechos</h2>
+<p>Puedes pedir en cualquier momento <strong>acceso</strong> a tus datos, su <strong>rectificación</strong>, su <strong>supresión</strong>, la <strong>limitación</strong> del tratamiento, la <strong>portabilidad</strong> y <strong>oponerte</strong> a él. Escríbenos a <a href="mailto:opositor.app@gmail.com">opositor.app@gmail.com</a> desde el correo de tu cuenta, o indicándolo, y te respondemos en un plazo máximo de un mes. Si tu petición se refiere a los datos que ve tu academia, se la trasladamos a ella.</p>
 <p>Si crees que no hemos tratado bien tus datos, puedes reclamar ante la <strong>Agencia Española de Protección de Datos</strong> (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
 
-<h2>8. Menores</h2>
-<p>Opositor está pensada para personas que preparan oposiciones. Para crear una cuenta hay que tener al menos 14 años, la edad que fija la ley española (art. 7 de la LOPDGDD).</p>
+<h2>10. Menores</h2>
+<p>Oposican está pensada para personas que preparan oposiciones. Para crear una cuenta hay que tener al menos 14 años, la edad que fija la ley española (art. 7 de la LOPDGDD).</p>
 
-<h2>9. Seguridad</h2>
-<p>Las comunicaciones con el servidor van cifradas (HTTPS). Cada usuario solo puede leer sus propios datos: la base de datos aplica reglas de acceso por fila. Las contraseñas se guardan cifradas.</p>
+<h2>11. Seguridad</h2>
+<p>Las comunicaciones con el servidor van cifradas (HTTPS). La base de datos aplica reglas de acceso por fila: cada usuario solo puede leer sus propios datos, y una academia solo ve el resumen de sus propios alumnos. Las contraseñas se guardan cifradas.</p>
 
-<h2>10. Cambios en esta política</h2>
+<h2>12. Cambios en esta política</h2>
 <p>Si cambiamos algo importante, lo avisaremos en la app o por correo. La fecha de arriba indica la última versión.</p>
+</div>
 </main>
 
 <footer>
-  <a href="./">Inicio</a><a href="borrar-cuenta.html">Borrar mi cuenta</a><a href="mailto:opositor.app@gmail.com">Contacto</a>
-  <p>© 2026 Opositor</p>
+  <div class="wrap">
+    <a class="marca" href="./"><img src="img/favicon.png" alt="" width="30" height="30">OPOSICAN</a>
+    <nav aria-label="Pie">
+      <a href="./">Inicio</a><a href="borrar-cuenta.html">Borrar mi cuenta</a><a href="mailto:opositor.app@gmail.com">Contacto</a>
+    </nav>
+    <p style="margin:0">© 2026 Oposican</p>
+  </div>
 </footer>
-</div>
 </body>
 </html>
