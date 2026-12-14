@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="estilo.css">
 <script>try{var t=localStorage.getItem('oposican_tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script src="tema.js" defer></script>
+<script src="lista-espera.js" defer></script>
 </head>
 <body>
 <a class="saltar" href="#main">Saltar al contenido</a>
@@ -40,7 +41,7 @@
       <h1>Tu oposición,<br><em>en el bolsillo</em></h1>
       <p class="lead" style="margin-top:18px">Temario sacado de la norma oficial, tests por tema y preguntas de exámenes reales con la cita de la ley. Estudia en el móvil o en el ordenador.</p>
       <div class="acc">
-        <a class="btn amb" href="mailto:opositor.app@gmail.com?subject=Quiero%20probar%20Oposican">Quiero probarla</a>
+        <a class="btn amb" href="#lista-espera">Apúntate a la lista</a>
         <a class="btn sec" href="#academias">Soy una academia</a>
       </div>
       <ul class="chips">
@@ -146,6 +147,61 @@
       <li><h3>Elige tu oposición</h3><p>Tienes <strong>15 días de prueba</strong> con la app completa: temario, tests, exámenes y dinámicas.</p></li>
       <li><h3>Estudia a tu ritmo</h3><p>En casa o en la guagua, cuando te venga bien. Si te sirve, sigues después de la prueba.</p></li>
     </ol>
+  </div>
+</section>
+
+<section id="lista-espera" class="espera">
+  <div class="wrap">
+    <div class="sec-t">
+      <p class="kick">Lista de espera</p>
+      <h2>Sé de los <em>primeros</em> en entrar</h2>
+      <p>Déjanos tu correo y tu oposición. Te escribimos cuando Oposican abra para ella, con tus 15 días de prueba.</p>
+    </div>
+    <form class="espera-f" id="espera-form" novalidate>
+      <div class="campo">
+        <label for="espera-email">Tu correo</label>
+        <input id="espera-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false"
+               maxlength="254" required placeholder="tucorreo@ejemplo.com" aria-describedby="espera-email-err">
+        <p class="err" id="espera-email-err" hidden>Revisa el correo: parece que falta algo.</p>
+      </div>
+      <div class="campo">
+        <label for="espera-opo">Tu oposición</label>
+        <select id="espera-opo" name="oposicion" required aria-describedby="espera-opo-err">
+          <option value="" selected disabled>Elige tu oposición</option>
+          <optgroup label="Gobierno de Canarias">
+            <option value="canarias">Auxiliar Administrativo (C2)</option>
+            <option value="admin_canarias_c1">Administrativo (C1)</option>
+            <option value="subalterno_canarias">Subalterno (Agrupación Profesional)</option>
+            <option value="celador_scs">Celador · Servicio Canario de la Salud</option>
+            <option value="policia_local_canarias">Policía Local de Canarias</option>
+            <option value="policia_canaria">Policía Canaria</option>
+          </optgroup>
+          <optgroup label="Estado">
+            <option value="aux_age_c2">Auxiliar Administrativo del Estado (C2)</option>
+            <option value="admin_age_c1">Administrativo del Estado (C1)</option>
+            <option value="policia_nacional">Policía Nacional</option>
+            <option value="guardia_civil">Guardia Civil</option>
+          </optgroup>
+          <option value="otra">Otra / aún no lo sé</option>
+        </select>
+        <p class="err" id="espera-opo-err" hidden>Elige una oposición (o «Otra / aún no lo sé»).</p>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="espera-web">No rellenes este campo</label><input id="espera-web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="campo">
+        <label class="check" for="espera-priv">
+          <input id="espera-priv" name="privacidad" type="checkbox" required aria-describedby="espera-priv-err">
+          <span>He leído y acepto la <a href="privacidad.html#lista-espera" target="_blank" rel="noopener">política de privacidad</a>. Solo usaremos tu correo para avisarte de la apertura.</span>
+        </label>
+        <p class="err" id="espera-priv-err" hidden>Tienes que aceptar la política de privacidad para apuntarte.</p>
+      </div>
+      <button class="btn amb" type="submit">Apuntarme</button>
+      <p class="estado" id="espera-estado" role="status" aria-live="polite"></p>
+    </form>
+    <div class="espera-ok" id="espera-ok" hidden tabindex="-1">
+      <span class="bocadillo">¡Apuntado!</span>
+      <h3>Ya estás en la lista</h3>
+      <p>Te escribiremos a <strong id="espera-ok-email"></strong> cuando Oposican abra para tu oposición. Si no lo ves, mira en promociones o en spam.</p>
+    </div>
   </div>
 </section>
 

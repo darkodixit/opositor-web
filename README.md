@@ -1,6 +1,6 @@
 # Oposican · web pública
 
-Web estática de la app Oposican: inicio (`index.html`), política de privacidad (`privacidad.html`) y borrado de cuenta (`borrar-cuenta.html`). Sin dependencias ni compilación: HTML, `estilo.css`, `tema.js` (botón claro/oscuro) e imágenes en `img/`. Todas las rutas son relativas, así que funciona igual en `usuario.github.io/opositor-web/` que en un dominio propio.
+Web estática de la app Oposican: inicio (`index.html`), política de privacidad (`privacidad.html`) y borrado de cuenta (`borrar-cuenta.html`). Sin dependencias ni compilación: HTML, `estilo.css`, `tema.js` (botón claro/oscuro), `lista-espera.js` (formulario de lista de espera → tabla `lista_espera` del Supabase de Oposican, solo INSERT con la clave publishable; requiere la migración `20261214160000_lista_espera.sql`) e imágenes en `img/`. Todas las rutas son relativas, así que funciona igual en `usuario.github.io/opositor-web/` que en un dominio propio.
 
 ## Estado
 
