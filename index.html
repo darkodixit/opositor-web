@@ -3,65 +3,205 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Opositor · Prepara tu oposición con el temario oficial</title>
-<meta name="description" content="Opositor es una app para preparar oposiciones de Canarias y del Estado: temario oficial, tests, exámenes reales y estudio sin conexión. 15 días de prueba.">
-<meta name="theme-color" content="#0b111a">
+<title>Oposican · Tu oposición, en el bolsillo</title>
+<meta name="description" content="Oposican es la app para preparar oposiciones de Canarias y del Estado: temario sobre la norma oficial, tests, exámenes reales, repaso con dinámicas y panel para academias. 15 días de prueba.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b111a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f8fc" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="Oposican · Tu oposición, en el bolsillo">
+<meta property="og:description" content="Temario oficial, tests y exámenes reales de 9 oposiciones de Canarias y del Estado.">
+<meta property="og:image" content="img/app-test.webp">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icono-192.png">
+<link rel="preload" as="image" href="img/app-test.webp" fetchpriority="high">
 <link rel="stylesheet" href="estilo.css">
+<script>try{var t=localStorage.getItem('oposican_tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="tema.js" defer></script>
 </head>
 <body>
-<div class="wrap">
+<a class="saltar" href="#main">Saltar al contenido</a>
 <header class="top">
-  <a class="marca" href="./"><span class="logo" aria-hidden="true">📘</span>Opositor</a>
-  <nav><a href="privacidad.html">Privacidad</a><a href="#contacto">Contacto</a></nav>
+  <div class="wrap">
+    <a class="marca" href="./"><img src="img/favicon.png" alt="" width="38" height="38">OPOSICAN</a>
+    <nav class="nav" aria-label="Principal">
+      <a class="opc" href="#funciones">La app</a>
+      <a class="opc" href="#oposiciones">Oposiciones</a>
+      <a href="#academias">Academias</a>
+    </nav>
+    <button class="tema" type="button" aria-label="Cambiar tema claro u oscuro" title="Tema claro / oscuro">◐</button>
+  </div>
 </header>
 
-<main>
-<h1>Prepara tu oposición con el temario oficial</h1>
-<p class="lead"><strong>Opositor</strong> es una app para estudiar oposiciones de Canarias y del Estado. Tienes el temario sacado de la norma oficial, tests por tema y exámenes reales de convocatorias anteriores. Todo funciona sin conexión.</p>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kick">App de oposiciones · Canarias y Estado</p>
+      <h1>Tu oposición,<br><em>en el bolsillo</em></h1>
+      <p class="lead" style="margin-top:18px">Temario sacado de la norma oficial, tests por tema y preguntas de exámenes reales con la cita de la ley. Estudia en el móvil o en el ordenador.</p>
+      <div class="acc">
+        <a class="btn amb" href="mailto:opositor.app@gmail.com?subject=Quiero%20probar%20Oposican">Quiero probarla</a>
+        <a class="btn sec" href="#academias">Soy una academia</a>
+      </div>
+      <ul class="chips">
+        <li>9 oposiciones</li>
+        <li>15 días de prueba</li>
+        <li>Sin anuncios</li>
+      </ul>
+    </div>
+    <div class="trio" aria-label="Capturas reales de la app">
+      <div class="ph l"><div class="sc"><img src="img/app-tema.webp" width="540" height="1169" alt="Tema del Estatuto de Autonomía de Canarias en esquema" decoding="async"></div><span class="tag">ESTUDIAR</span></div>
+      <div class="ph m"><div class="sc"><img src="img/app-test.webp" width="540" height="1169" alt="Pregunta de examen oficial con sus opciones" fetchpriority="high"></div><span class="tag c">TEST OFICIAL</span></div>
+      <div class="ph r"><div class="sc"><img src="img/app-repaso.webp" width="540" height="1169" alt="Dinámica de verdadero o falso" decoding="async"></div><span class="tag g">REPASO</span></div>
+    </div>
+  </div>
+</section>
 
-<div class="grid">
-  <div class="card"><div class="kpi">9<small>oposiciones</small></div></div>
-  <div class="card"><div class="kpi">15 días<small>de prueba con tu cuenta</small></div></div>
-</div>
+<section id="funciones">
+  <div class="wrap">
+    <div class="sec-t">
+      <p class="kick">Así es por dentro</p>
+      <h2>Todo lo que pide el examen, <em>en una app</em></h2>
+      <p>Capturas reales de Oposican, tal como las ves en tu móvil.</p>
+    </div>
 
-<h2>Oposiciones incluidas</h2>
-<ul class="chips">
-  <li>Auxiliar Administrativo · Gobierno de Canarias</li>
-  <li>Administrativo · Gobierno de Canarias</li>
-  <li>Subalterno · Gobierno de Canarias</li>
-  <li>Celador · Servicio Canario de la Salud</li>
-  <li>Policía Local de Canarias</li>
-  <li>Auxiliar Administrativo del Estado</li>
-  <li>Administrativo del Estado</li>
-  <li>Policía Nacional</li>
-  <li>Guardia Civil</li>
-</ul>
+    <div class="fila">
+      <div class="ph"><div class="sc"><img src="img/app-tema.webp" width="540" height="1169" alt="Tema con su mapa de ideas" loading="lazy" decoding="async"></div></div>
+      <div>
+        <div class="num">1</div>
+        <h3>Temario sobre la norma oficial</h3>
+        <p>Cada tema se apoya en la ley que pide la convocatoria, con sus artículos. Lo ves en esquema, por ideas, y bajas al detalle cuando lo necesitas.</p>
+        <ul class="vinetas"><li>Mapa del tema y frases clave</li><li>Cada idea con su artículo para ir a la fuente</li><li>Tests del tema al terminar de leerlo</li></ul>
+      </div>
+    </div>
 
-<h2>Qué tiene</h2>
-<div class="grid">
-  <div class="card"><h3>📑 Temario oficial</h3><p>Cada tema se apoya en la ley o la norma oficial que pide la convocatoria, con sus artículos.</p></div>
-  <div class="card"><h3>✅ Tests y exámenes reales</h3><p>Tests por tema y por bloque, y preguntas de exámenes oficiales de otros años.</p></div>
-  <div class="card"><h3>📴 Sin conexión</h3><p>El temario y los tests van dentro de la app. Solo necesitas internet para entrar en tu cuenta.</p></div>
-  <div class="card"><h3>🏫 Academias</h3><p>Si tu academia usa Opositor, te da un código y entras en su grupo desde la app.</p></div>
-</div>
+    <div class="fila inv">
+      <div class="ph"><div class="sc"><img src="img/app-test.webp" width="540" height="1169" alt="Test con pregunta de examen oficial" loading="lazy" decoding="async"></div></div>
+      <div>
+        <div class="num">2</div>
+        <h3>Tests y exámenes reales</h3>
+        <p>Tests por tema y por bloque, simulacros y preguntas de exámenes oficiales de otros años. Al corregir ves el artículo que da la respuesta.</p>
+        <ul class="vinetas"><li>Preguntas oficiales con su convocatoria y año</li><li>Nota con la penalización real del examen</li><li>Repaso de las que fallaste</li></ul>
+      </div>
+    </div>
 
-<h2>Cómo funciona</h2>
-<div class="card">
-  <p>Te creas una cuenta con tu correo o con Google. Desde ese momento tienes <strong>15 días de prueba</strong> con la app completa. Si te sirve, puedes seguir usándola después.</p>
-  <p class="muted">Para entrar hace falta cuenta: así tu acceso es tuyo y te sigue si cambias de móvil.</p>
-</div>
+    <div class="fila">
+      <div class="ph"><div class="sc"><img src="img/app-dinamicas.webp" width="540" height="1169" alt="Lista de dinámicas de repaso" loading="lazy" decoding="async"></div></div>
+      <div>
+        <div class="num">3</div>
+        <h3>Repaso que no aburre</h3>
+        <p>Dinámicas cortas para fijar lo que más cae: verdadero o falso, caza el error en una cita de la ley, quién lo hace, línea de plazos… o todas mezcladas.</p>
+      </div>
+    </div>
 
-<h2 id="contacto">Contacto</h2>
-<div class="card">
-  <p>¿Dudas, una academia interesada o algún fallo en el temario? Escríbenos:</p>
-  <a class="cta" href="mailto:opositor.app@gmail.com">opositor.app@gmail.com</a>
-</div>
+    <div class="fila inv">
+      <div class="ph"><div class="sc"><img src="img/app-opi.webp" width="540" height="1002" alt="Opi respondiendo una duda con el temario" loading="lazy" decoding="async"></div></div>
+      <div>
+        <div class="num">4</div>
+        <h3>Opi, tu compañero de estudio</h3>
+        <p>¿Dudas entre el recurso de alzada y el de reposición? Pregúntale a Opi y te lo explica con tu temario, citando el tema y la ley.</p>
+      </div>
+    </div>
+
+    <div class="fila">
+      <div class="ph"><div class="sc"><img src="img/app-convocatorias.webp" width="540" height="1169" alt="Cambios en el temario y estado de las convocatorias" loading="lazy" decoding="async"></div></div>
+      <div>
+        <div class="num">5</div>
+        <h3>Convocatorias y cambios en la ley</h3>
+        <p>Vigilamos el BOE y el BOC: te avisamos si una norma de tu temario cambia de redacción y te decimos en qué punto está cada convocatoria.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="oposiciones">
+  <div class="wrap">
+    <div class="sec-t">
+      <p class="kick">Oposiciones incluidas</p>
+      <h2><em>9 oposiciones</em> en una sola app</h2>
+      <p>Eliges la tuya al entrar y puedes cambiar cuando quieras. Cada una guarda su propio progreso.</p>
+    </div>
+    <ul class="opos">
+      <li><span aria-hidden="true">🏛️</span><div><b>Auxiliar Administrativo (C2)</b><small>Gobierno de Canarias</small></div></li>
+      <li><span aria-hidden="true">🏛️</span><div><b>Administrativo (C1)</b><small>Gobierno de Canarias</small></div></li>
+      <li><span aria-hidden="true">🗂️</span><div><b>Subalterno (Agrupación Profesional)</b><small>Gobierno de Canarias</small></div></li>
+      <li><span aria-hidden="true">🏥</span><div><b>Celador</b><small>Servicio Canario de la Salud</small></div></li>
+      <li><span aria-hidden="true">🚓</span><div><b>Policía Local de Canarias</b><small>Escala básica · convocatoria unificada</small></div></li>
+      <li><span aria-hidden="true">📁</span><div><b>Auxiliar Administrativo del Estado (C2)</b><small>Administración General del Estado · INAP</small></div></li>
+      <li><span aria-hidden="true">📁</span><div><b>Administrativo del Estado (C1)</b><small>Administración General del Estado · INAP</small></div></li>
+      <li><span aria-hidden="true">🛡️</span><div><b>Policía Nacional</b><small>Escala Básica</small></div></li>
+      <li><span aria-hidden="true">🛡️</span><div><b>Guardia Civil</b><small>Cabos y Guardias</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="sec-t">
+      <p class="kick">Cómo funciona</p>
+      <h2>Empieza en <em>un minuto</em></h2>
+    </div>
+    <ol class="pasos">
+      <li><h3>Crea tu cuenta</h3><p>Con tu correo o con Google. Tu acceso es tuyo y te sigue si cambias de móvil.</p></li>
+      <li><h3>Elige tu oposición</h3><p>Tienes <strong>15 días de prueba</strong> con la app completa: temario, tests, exámenes y dinámicas.</p></li>
+      <li><h3>Estudia a tu ritmo</h3><p>En casa o en la guagua, cuando te venga bien. Si te sirve, sigues después de la prueba.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="academias" class="aca">
+  <div class="wrap">
+    <div class="sec-t">
+      <p class="kick">Para academias</p>
+      <h2>Tu academia, <em>con su propia app</em></h2>
+      <p>Da a tus alumnos todo el temario y los tests de Oposican con el nombre y el logo de tu academia, y sigue cómo avanzan desde un panel.</p>
+    </div>
+    <div class="aca-g">
+      <article class="aca-c">
+        <h3>Alta de alumnos en un momento</h3>
+        <p>Pega la lista de correos o sube un CSV o un Excel. Cada alumno recibe un código personal que solo vale para su correo, y ves de un vistazo cuántas plazas te quedan.</p>
+        <div class="ph"><div class="sc"><img src="img/app-panel.webp" width="540" height="1200" alt="Panel de academia con plazas contratadas y alta por lista" loading="lazy" decoding="async"></div></div>
+      </article>
+      <article class="aca-c">
+        <h3>Progreso de cada alumno</h3>
+        <p>Tests hechos, porcentaje de aciertos, día del último test y los temas que más le cuestan. Así sabes a quién reforzar antes del examen.</p>
+        <img class="prog" src="img/panel-progreso.webp" width="666" height="186" alt="Tarjeta de progreso de un alumno: 1 test, 67 % de aciertos" loading="lazy" decoding="async">
+        <div class="opi-s"><img src="img/opi.webp" width="180" height="180" alt="" loading="lazy" decoding="async"></div>
+      </article>
+      <article class="aca-c">
+        <h3>Con tu marca</h3>
+        <p>Tus alumnos ven arriba «Estudias con» y el nombre y el logo de tu academia. Las altas y bajas las llevas tú, y cada baja libera su plaza.</p>
+        <div class="ph"><div class="sc"><img src="img/app-marca.webp" width="540" height="1200" alt="La app de un alumno con la marca de su academia" loading="lazy" decoding="async"></div></div>
+      </article>
+    </div>
+    <div class="aca-cta">
+      <p><strong>¿Tienes una academia de oposiciones?</strong> Escríbenos y te enseñamos la app con el logo de tu academia.</p>
+      <a class="btn amb" href="mailto:opositor.app@gmail.com?subject=Academia%20interesada%20en%20Oposican">Hablemos</a>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contacto">
+  <div class="wrap">
+    <img class="opi" src="img/opi.webp" width="480" height="480" alt="Opi, la mascota de Oposican" loading="lazy" decoding="async">
+    <div>
+      <span class="bocadillo">¿Hablamos?</span>
+      <h2 style="margin-top:14px">Dudas, academias o un fallo en el temario</h2>
+      <p>Te respondemos en el correo:</p>
+      <a class="btn amb" href="mailto:opositor.app@gmail.com">opositor.app@gmail.com</a>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  <a href="privacidad.html">Política de privacidad</a><a href="borrar-cuenta.html">Borrar mi cuenta</a><a href="mailto:opositor.app@gmail.com">Contacto</a>
-  <p>© 2026 Opositor</p>
+  <div class="wrap">
+    <a class="marca" href="./"><img src="img/favicon.png" alt="" width="30" height="30">OPOSICAN</a>
+    <nav aria-label="Pie">
+      <a href="privacidad.html">Política de privacidad</a><a href="borrar-cuenta.html">Borrar mi cuenta</a><a href="mailto:opositor.app@gmail.com">Contacto</a>
+    </nav>
+    <p style="margin:0">© 2026 Oposican</p>
+  </div>
 </footer>
-</div>
 </body>
 </html>
