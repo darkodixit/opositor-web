@@ -4,9 +4,9 @@ Web estática de la app Oposican: inicio (`index.html`), política de privacidad
 
 ## Estado
 
-**No está publicada.** El repositorio es privado y GitHub Pages está desactivado.
+**Publicada** en GitHub Pages (rama `main`, raíz): https://darkodixit.github.io/opositor-web/ — repositorio público desde el 14-dic-2026.
 
-## Cómo publicarla (cuando se decida)
+## Cómo se publica
 
 1. En GitHub: *Settings → Pages → Source: Deploy from a branch*, rama `main`, carpeta `/ (root)`.
 2. Con dominio propio (opcional):
@@ -19,5 +19,5 @@ Web estática de la app Oposican: inicio (`index.html`), política de privacidad
 
 ## Pendiente antes de publicar
 
-- Nombre, NIF y dirección del titular en la política de privacidad (punto 1).
+- Dirección postal del titular en la política (punto 1): el hueco está comentado en `privacidad.html`; no se publica hasta que Yared lo diga.
 - Correo propio de Oposican, si se crea (hoy se usa `opositor.app@gmail.com`).
